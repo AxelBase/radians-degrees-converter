@@ -1,0 +1,51 @@
+:root {
+    --brand-green: #10b981;
+    --brand-green-hover: #059669;
+    --brand-light-green: #ecfdf5;
+    --glass-white: rgba(255, 255, 255, 0.9);
+    --bubbly-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+    --transition-smooth: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #1f2937;
+    overflow-x: hidden;
+    padding-bottom: 80px; /* Space for fixed footer */
+}
+
+/* Bubbly Card Style */
+.bubbly-card {
+    background: white;
+    border-radius: 24px;
+    border: none;
+    box-shadow: var(--bubbly-shadow);
+    transition: var(--transition-smooth);
+}
+
+.bubbly-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 35px -10px rgba(16, 185, 129, 0.15);
+}
+
+/* Custom Inputs */
+.form-control {
+    border-radius: 15px;
+    border: 2px solid #f3f4f6;
+    padding: 0.75rem 1.2rem;
+    transition: var(--transition-smooth);
+}
+
+.form-control:focus {
+    border-color: var(--brand-green);
+    box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.1);
+}
+
+/* Section Spacing */
+.section-padding {
+    padding: 100px 0;
+}

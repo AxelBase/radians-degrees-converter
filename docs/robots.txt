@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://radians-degrees-converter.vercel.app/sitemap.xml
